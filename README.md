@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Unemployment Analysis in India
 
 ## 📌 Project Overview
@@ -65,3 +66,6 @@ The project uses the **Unemployment in India** dataset containing:
 
 - GitHub: https://github.com/Rahul9860
 - LinkedIn: https://www.linkedin.com/in/rahul-rathod-8b46532a2/
+=======
+# Unemployment-Analysis
+>>>>>>> 6d28e2fef7373052d1a6414c269568235d83f572
